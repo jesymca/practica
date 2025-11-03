@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratorio de Robótica | Innovación y Automatización</title>
+    <!-- Carga de Tailwind CSS para un diseño moderno y responsive -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración para usar la fuente Inter y colores temáticos -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7f9; /* Fondo claro para contraste */
+        }
+    </style>
+</head>
+<body class="antialiased text-gray-800">
+
+    <!-- Navbar/Header Responsive -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo del Laboratorio -->
+                <div class="flex-shrink-0">
+                    <span class="text-2xl font-bold text-indigo-700">
+                        <svg class="inline-block w-6 h-6 mr-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 10v6m14-6v6m-4-6h4m-4 0v6m-4-6h4m-4 0v6M5 6h4m-4 0v6m4-6h4m-4 0v6m-4 0h4m-4 0v6M9 6h4m-4 0v6m4-6h4m-4 0v6m-4 0h4m-4 0v6"></path></svg>
+                        Robótica <span class="text-gray-500">LAB</span>
+                    </span>
+                </div>
+                
+                <!-- Menú de Navegación (Desktop) -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-sm font-medium text-gray-500 hover:text-indigo-600 transition duration-150 ease-in-out">Inicio</a>
+                    <a href="#proyectos" class="text-sm font-medium text-gray-500 hover:text-indigo-600 transition duration-150 ease-in-out">Proyectos</a>
+                    <a href="#servicios" class="text-sm font-medium text-gray-500 hover:text-indigo-600 transition duration-150 ease-in-out">Servicios</a>
+                    <a href="#equipo" class="text-sm font-medium text-gray-500 hover:text-indigo-600 transition duration-150 ease-in-out">Equipo</a>
+                    <a href="#contacto" class="text-sm font-medium text-indigo-700 border-b-2 border-indigo-500">Contacto</a>
+                </nav>
+
+                <!-- Botón de Menú Móvil (Hamburguesa) -->
+                <button id="menu-toggle" class="md:hidden p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" aria-expanded="false">
+                    <!-- Icono de Hamburguesa -->
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Menú Móvil (Hidden por defecto) -->
+        <div id="mobile-menu" class="hidden md:hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#inicio" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-indigo-50 hover:text-indigo-700">Inicio</a>
+                <a href="#proyectos" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-indigo-50 hover:text-indigo-700">Proyectos</a>
+                <a href="#servicios" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-indigo-50 hover:text-indigo-700">Servicios</a>
+                <a href="#equipo" class="block px-3 py-2 rounded-md text-base font-medium text-gray-700 hover:bg-indigo-50 hover:text-indigo-700">Equipo</a>
+                <a href="#contacto" class="block px-3 py-2 rounded-md text-base font-medium text-indigo-700 bg-indigo-50">Contacto</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección 1: Hero / Introducción -->
+        <section id="inicio" class="bg-indigo-700 text-white pt-16 pb-24 sm:pt-24 sm:pb-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="lg:grid lg:grid-cols-12 lg:gap-8 items-center">
+                    <!-- Contenido de Texto -->
+                    <div class="lg:col-span-6 xl:col-span-7">
+                        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight">
+                            El Futuro de la <span class="block text-indigo-300">Robótica y la IA</span>
+                        </h1>
+                        <p class="mt-6 text-xl text-indigo-200 leading-relaxed">
+                            En el Laboratorio de Robótica, diseñamos y construimos sistemas autónomos que impulsan la innovación en industria, medicina y exploración espacial.
+                        </p>
+                        <div class="mt-10 flex flex-col sm:flex-row sm:space-x-4 space-y-4 sm:space-y-0">
+                            <a href="#proyectos" class="inline-flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-xl shadow-lg text-indigo-700 bg-white hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+                                Ver Proyectos
+                            </a>
+                            <a href="#contacto" class="inline-flex items-center justify-center px-8 py-3 border border-white text-base font-medium rounded-xl text-white hover:bg-indigo-600 transition duration-300 transform hover:scale-105">
+                                Contáctanos
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Imagen o Ilustración de Robótica (Placeholder) -->
+                    <div class="mt-12 lg:mt-0 lg:col-span-6 xl:col-span-5 flex justify-center">
+                        <div class="p-8 bg-indigo-800 rounded-3xl shadow-2xl w-full max-w-sm transform hover:rotate-2 transition duration-500 ease-in-out">
+                            <svg class="w-full h-auto text-indigo-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="3" y="10" width="18" height="12" rx="2" ry="2"></rect>
+                                <path d="M7 10V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v5"></path>
+                                <line x1="12" y1="18" x2="12" y2="22"></line>
+                                <path d="M14 22l-2-2-2 2"></path>
+                                <path d="M17 14h.01"></path>
+                                <path d="M7 14h.01"></path>
+                            </svg>
+                            <p class="mt-4 text-center text-sm font-medium text-indigo-300">Sistema Autónomo de Exploración V3</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 2: Nuestros Proyectos (Cards) -->
+        <section id="proyectos" class="py-20 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Innovación</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                        Proyectos Destacados
+                    </p>
+                </div>
+
+                <div class="mt-12 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
+                    
+                    <!-- Tarjeta de Proyecto 1 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                        <svg class="h-10 w-10 text-indigo-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        <h3 class="text-xl font-bold text-gray-900">Brazo Robótico Industrial</h3>
+                        <p class="mt-3 text-base text-gray-600">
+                            Desarrollo de un sistema de manipulación de alta precisión para líneas de ensamblaje complejas.
+                        </p>
+                        <a href="#" class="mt-4 text-indigo-600 font-medium inline-flex items-center hover:text-indigo-800">
+                            Saber más &rarr;
+                        </a>
+                    </div>
+
+                    <!-- Tarjeta de Proyecto 2 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                        <svg class="h-10 w-10 text-indigo-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"></path></svg>
+                        <h3 class="text-xl font-bold text-gray-900">Drones de Mapeo Autónomo</h3>
+                        <p class="mt-3 text-base text-gray-600">
+                            Flota de vehículos aéreos no tripulados para el monitoreo y cartografía de terrenos de difícil acceso.
+                        </p>
+                        <a href="#" class="mt-4 text-indigo-600 font-medium inline-flex items-center hover:text-indigo-800">
+                            Saber más &rarr;
+                        </a>
+                    </div>
+
+                    <!-- Tarjeta de Proyecto 3 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl shadow-xl hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                        <svg class="h-10 w-10 text-indigo-500 mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H9a1 1 0 01-1-1v-1a2 2 0 00-2-2H4.8a2 2 0 01-2-2V4a2 2 0 012-2h14.4A2 2 0 0122 4v10a2 2 0 01-2 2h-1.2a2 2 0 00-2 2v1a1 1 0 01-1 1z"></path></svg>
+                        <h3 class="text-xl font-bold text-gray-900">Asistentes Médicos Biónicos</h3>
+                        <p class="mt-3 text-base text-gray-600">
+                            Robots de asistencia para cirugías mínimamente invasivas y rehabilitación de pacientes.
+                        </p>
+                        <a href="#" class="mt-4 text-indigo-600 font-medium inline-flex items-center hover:text-indigo-800">
+                            Saber más &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sección 3: Equipo (Grid) -->
+        <section id="equipo" class="py-20 sm:py-24 bg-gray-100">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Talento</h2>
+                    <p class="mt-2 text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                        Conoce a Nuestros Expertos
+                    </p>
+                </div>
+                
+                <div class="mt-12 grid grid-cols-2 gap-8 lg:grid-cols-4">
+                    
+                    <!-- Miembro 1 -->
+                    <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-lg transition duration-300 hover:shadow-xl">
+                        <!-- Placeholder de Imagen (Color y Símbolo) -->
+                        <div class="w-24 h-24 rounded-full bg-blue-200 flex items-center justify-center text-3xl font-bold text-blue-700 mb-4 border-4 border-blue-500">
+                            A
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900">Dr. Arturo Ríos</h3>
+                        <p class="text-indigo-600 text-sm">Director de Investigación</p>
+                        <p class="mt-2 text-xs text-gray-500">Especialista en IA y Control Robótico Avanzado.</p>
+                    </div>
+
+                    <!-- Miembro 2 -->
+                    <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-lg transition duration-300 hover:shadow-xl">
+                        <div class="w-24 h-24 rounded-full bg-pink-200 flex items-center justify-center text-3xl font-bold text-pink-700 mb-4 border-4 border-pink-500">
+                            M
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900">Ing. María Soto</h3>
+                        <p class="text-indigo-600 text-sm">Ingeniera Mecánica Robótica</p>
+                        <p class="mt-2 text-xs text-gray-500">Experta en diseño y fabricación de actuadores.</p>
+                    </div>
+
+                    <!-- Miembro 3 -->
+                    <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-lg transition duration-300 hover:shadow-xl">
+                        <div class="w-24 h-24 rounded-full bg-green-200 flex items-center justify-center text-3xl font-bold text-green-700 mb-4 border-4 border-green-500">
+                            C
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900">Lic. Carlos Vega</h3>
+                        <p class="text-indigo-600 text-sm">Desarrollador de Software</p>
+                        <p class="mt-2 text-xs text-gray-500">Encargado de sistemas operativos robóticos (ROS).</p>
+                    </div>
+
+                    <!-- Miembro 4 -->
+                    <div class="flex flex-col items-center text-center p-6 bg-white rounded-xl shadow-lg transition duration-300 hover:shadow-xl">
+                        <div class="w-24 h-24 rounded-full bg-yellow-200 flex items-center justify-center text-3xl font-bold text-yellow-700 mb-4 border-4 border-yellow-500">
+                            J
+                        </div>
+                        <h3 class="text-lg font-semibold text-gray-900">Dr. Julián Cruz</h3>
+                        <p class="text-indigo-600 text-sm">Vision por Computadora</p>
+                        <p class="mt-2 text-xs text-gray-500">Algoritmos de percepción y reconocimiento de objetos.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección 4: Formulario de Contacto -->
+        <section id="contacto" class="py-20 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="max-w-3xl mx-auto">
+                    <div class="text-center">
+                        <h2 class="text-base text-indigo-600 font-semibold tracking-wide uppercase">Contáctanos</h2>
+                        <p class="mt-2 text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                            ¿Tienes un desafío robótico?
+                        </p>
+                        <p class="mt-4 text-lg text-gray-600">
+                            Déjanos un mensaje y nuestro equipo se pondrá en contacto contigo en breve.
+                        </p>
+                    </div>
+
+                    <!-- Formulario -->
+                    <form action="#" method="POST" class="mt-12 space-y-6 bg-white p-8 rounded-2xl shadow-2xl border border-gray-100">
+                        <div>
+                            <label for="nombre" class="block text-sm font-medium text-gray-700">Nombre Completo</label>
+                            <input type="text" name="nombre" id="nombre" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 transition duration-150">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Correo Electrónico</label>
+                            <input type="email" name="email" id="email" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 transition duration-150">
+                        </div>
+                        <div>
+                            <label for="mensaje" class="block text-sm font-medium text-gray-700">Tu Mensaje / Consulta</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" required class="mt-1 block w-full px-4 py-2 border border-gray-300 rounded-lg shadow-sm focus:ring-indigo-500 focus:border-indigo-500 transition duration-150"></textarea>
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-xl shadow-lg text-base font-medium text-white bg-indigo-600 hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500 transition duration-300 transform hover:scale-[1.01]">
+                                Enviar Consulta
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Columna 1: Logo y Misión -->
+                <div>
+                    <h3 class="text-xl font-bold text-indigo-400 mb-4">Robótica LAB</h3>
+                    <p class="text-sm text-gray-400">Impulsando la próxima generación de sistemas robóticos y soluciones de automatización inteligente.</p>
+                </div>
+
+                <!-- Columna 2: Enlaces Rápidos -->
+                <div>
+                    <h3 class="text-md font-semibold mb-4 text-gray-300">Navegación</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#inicio" class="hover:text-indigo-400 transition duration-150">Inicio</a></li>
+                        <li><a href="#proyectos" class="hover:text-indigo-400 transition duration-150">Proyectos</a></li>
+                        <li><a href="#equipo" class="hover:text-indigo-400 transition duration-150">Equipo</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Legal -->
+                <div>
+                    <h3 class="text-md font-semibold mb-4 text-gray-300">Legal</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-indigo-400 transition duration-150">Términos de Servicio</a></li>
+                        <li><a href="#" class="hover:text-indigo-400 transition duration-150">Política de Privacidad</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Contacto -->
+                <div>
+                    <h3 class="text-md font-semibold mb-4 text-gray-300">Contacto</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>Email: info@roboticlab.com</li>
+                        <li>Teléfono: +52 55 1234 5678</li>
+                        <li>Dirección: Calle Innovación 456, Ciudad Tecnológica</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="mt-12 pt-8 border-t border-gray-700 text-center">
+                <p class="text-sm text-gray-500">&copy; 2025 Laboratorio de Robótica. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript para la funcionalidad del menú móvil -->
+    <script>
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            // Alterna la clase 'hidden' para mostrar u ocultar el menú móvil
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Ocultar el menú móvil al hacer clic en un enlace (para navegación de una sola página)
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', function() {
+                document.getElementById('mobile-menu').classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
